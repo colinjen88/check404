@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show:*)",
+      "Bash(pip install:*)",
+      "Bash(pyinstaller --onefile --noconsole --name \"URL爬蟲404檢測工具\" gui.py)",
+      "Bash(cmd /c build.bat)",
+      "Bash(if exist:*)"
+    ]
+  }
+}

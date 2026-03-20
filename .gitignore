@@ -1,0 +1,16 @@
+# Ignore generated json and txt reports
+urls_pages.json
+urls_pages.txt
+urls_resources.json
+urls_resources.txt
+404_pages.json
+404_pages.txt
+404_resources.json
+404_resources.txt
+
+# Python pyinstaller outputs
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
